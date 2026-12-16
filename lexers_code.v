@@ -315,13 +315,13 @@ pub fn CPPLexer.new() CPPLexer {
 			lang_name:        'C++'
 			lang_aliases:     ['cpp', 'c++', 'cxx', 'cc', 'hpp', 'hxx']
 			keywords:         ['alignas', 'alignof', 'auto', 'break', 'case', 'catch', 'class',
-				'const', 'constexpr', 'continue', 'default', 'delete', 'do', 'else', 'enum',
-				'explicit', 'export', 'extern', 'for', 'friend', 'goto', 'if', 'inline', 'mutable',
-				'namespace', 'new', 'noexcept', 'operator', 'override', 'private', 'protected',
-				'public', 'return', 'sizeof', 'static', 'static_cast', 'dynamic_cast',
-				'reinterpret_cast', 'const_cast', 'struct', 'switch', 'template', 'this', 'throw',
-				'try', 'typedef', 'typename', 'union', 'using', 'virtual', 'volatile', 'while',
-				'final', 'co_await', 'co_return', 'co_yield']
+				'const', 'constexpr', 'continue', 'default', 'delete', 'do', 'else', 'enum', 'explicit',
+				'export', 'extern', 'for', 'friend', 'goto', 'if', 'inline', 'mutable', 'namespace',
+				'new', 'noexcept', 'operator', 'override', 'private', 'protected', 'public', 'return',
+				'sizeof', 'static', 'static_cast', 'dynamic_cast', 'reinterpret_cast', 'const_cast',
+				'struct', 'switch', 'template', 'this', 'throw', 'try', 'typedef', 'typename',
+				'union', 'using', 'virtual', 'volatile', 'while', 'final', 'co_await', 'co_return',
+				'co_yield']
 			types:            ['void', 'bool', 'char', 'wchar_t', 'char8_t', 'char16_t', 'char32_t',
 				'short', 'int', 'long', 'float', 'double', 'signed', 'unsigned', 'size_t', 'string',
 				'vector', 'map', 'unique_ptr', 'shared_ptr']
@@ -376,8 +376,8 @@ pub fn SQLLexer.new() SQLLexer {
 				'union', 'all', 'primary', 'key', 'foreign', 'references', 'unique', 'default',
 				'constraint', 'begin', 'commit', 'rollback']
 			types:            ['int', 'integer', 'bigint', 'smallint', 'varchar', 'char', 'text',
-				'boolean', 'bool', 'float', 'double', 'decimal', 'numeric', 'date', 'time',
-				'timestamp', 'blob', 'json', 'uuid']
+				'boolean', 'bool', 'float', 'double', 'decimal', 'numeric', 'date', 'time', 'timestamp',
+				'blob', 'json', 'uuid']
 			constants:        ['null', 'true', 'false']
 			builtins:         ['count', 'sum', 'avg', 'min', 'max', 'coalesce', 'now', 'cast',
 				'lower', 'upper', 'length', 'substring']
