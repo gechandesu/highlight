@@ -41,11 +41,11 @@ def greet(name: str) -> str:
 
 	mut renderer := markdown.HTMLRenderer{
 		code_highlighter: fn [formatter] (lang string, code string) string {
-			lexer := highlight.lexer_by_name(lang) or { return '' }
+			lexer := highlight.lexer_by_name(lang) or { return code }
 			return highlight.highlight(code,
 				lexer:     lexer
 				formatter: formatter
-			) or { '' }
+			) or { code }
 		}
 	}
 
